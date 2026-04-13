@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pbsync-smtp-proxy", "pbsync-smtp-proxy.csproj", "{0072D2D6-F919-030A-6353-0782599AD337}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0072D2D6-F919-030A-6353-0782599AD337}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0072D2D6-F919-030A-6353-0782599AD337}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0072D2D6-F919-030A-6353-0782599AD337}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0072D2D6-F919-030A-6353-0782599AD337}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {02CC6D9C-D0FD-45FE-A13E-278472ED7C3F}
+	EndGlobalSection
+EndGlobal

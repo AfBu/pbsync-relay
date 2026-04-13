@@ -1,0 +1,17 @@
+services:
+  smtp-relay:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pbsync-smtp-proxy:latest
+    container_name: pbsync-smtp-proxy
+    restart: unless-stopped
+    ports:
+      - "2525:2525"
+    environment:
+      PBRELAY_PORT: "2525"
+      PBRELAY_SMTP_SERVER: "smtp.example.com"
+      PBRELAY_SMTP_PORT: "465"
+      PBRELAY_SMTP_USER: "user"
+      PBRELAY_SMTP_PASSWORD: "password"
+      PBRELAY_SMTP_USE_SSL: "true"
